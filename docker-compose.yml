@@ -1,0 +1,13 @@
+
+services:
+  portfolio:
+    build: .
+    container_name: portofolio-container
+    ports:
+      - "8083:80"
+    restart: unless-stopped
+    volumes:
+      - portfolio_data:/var/lib/mysql
+
+volumes:
+  portfolio_data:
